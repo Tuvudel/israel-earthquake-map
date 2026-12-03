@@ -1,4 +1,7 @@
 epiid,latitude,longitude,date,date-time,magnitude,depth,felt?,city,area,country,on_land,location_text,distance_from
+202612022302,34.764353434244796,32.62880117681962,02/12/2026,02/12/2026 23:02:33,3.62,11.051432291666666,False,Pissoúri,Cyprus,Cyprus,True,12km SSE of Pissoúri,12km South-Southeast
+202612021142,32.8917287190755,35.58486022949219,02/12/2026,02/12/2026 11:42:43,1.88,9.285481770833336,False,Tūbā Zangarīya,HaZafon,Israel,True,"8km N of Tūbā Zangarīya, Israel",8km North
+202612012236,30.54159037272135,35.28527236566312,01/12/2026,01/12/2026 22:36:34,1.8,18.741861979166668,False,Ash-Shūbak,South,Jordan,True,"26km E of Ash-Shūbak, Jordan",26km East
 202611302248,35.070597330729164,35.12853064903845,30/11/2026,30/11/2026 22:48:41,3.2,116.2109375,False,Ţarţūs,North,Syria,False,72km ESE of Tartus coast,72km East-Southeast
 202611301347,35.62410481770834,35.32396834935897,30/11/2026,30/11/2026 13:47:21,3.08,124.86979166666666,False,Latakia,North,Syria,False,43km ESE of Latakia coast,43km East-Southeast
 202611290649,34.44903564453126,25.799260779272153,29/11/2026,29/11/2026 06:49:30,3.7773595800474364,29.850260416666664,False,Ierápetra,Crete,Greece,False,63km N of Crete coast,63km North
