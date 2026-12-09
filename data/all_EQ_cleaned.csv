@@ -1,4 +1,5 @@
 epiid,latitude,longitude,date,date-time,magnitude,depth,felt?,city,area,country,on_land,location_text,distance_from
+202612080157,34.13598632812499,26.67311115506329,08/12/2026,08/12/2026 01:57:57,4.22,0.9114583333333334,False,Palekastro,Crete,Greece,False,124km NNW of Crete coast,124km North-Northwest
 202612070017,34.01575724283853,35.70243893393987,07/12/2026,07/12/2026 00:17:32,2.4379815044572224,7.633463541666667,False,Aajaltoûn,North,Lebanon,True,"6km SSW of Aajaltoûn, Lebanon",6km South-Southwest
 202612061748,35.705769856770836,30.125325520833336,06/12/2026,06/12/2026 17:48:04,3.84,32.35677083333333,False,Beymelek,South,Turkey,False,61km N of Antalya coast,61km North
 202612061516,32.87528228759765,35.112223815917964,06/12/2026,06/12/2026 15:16:07,1.77123629139475,5.668131510416666,False,‘En HaMifrats,HaZafon,Israel,True,"3km NNW of ‘En HaMifrats, Israel",3km North-Northwest
