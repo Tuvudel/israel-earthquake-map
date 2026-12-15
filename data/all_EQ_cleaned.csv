@@ -1,4 +1,5 @@
 epiid,latitude,longitude,date,date-time,magnitude,depth,felt?,city,area,country,on_land,location_text,distance_from
+202612130435,34.50574747721353,32.84657461431961,13/12/2026,13/12/2026 04:35:23,3.92,13.785807291666666,False,Kolossi,Cyprus,Cyprus,False,20km NNE of Akrotiri coast,20km North-Northeast
 202612121204,32.537279764811196,35.55797882080077,12/12/2026,12/12/2026 12:04:45,2.19,17.85888671875,False,Waqqāş,HaZafon,Israel,True,"4km E of Waqqāş, Israel",4km East
 202612112352,32.950141906738274,34.97271270751953,11/12/2026,11/12/2026 23:52:30,2.65,11.193847656249998,False,Acre,HaZafon,Israel,False,10km ESE of HaZafon coast,10km East-Southeast
 202612112335,31.418922424316406,35.551849741994594,11/12/2026,11/12/2026 23:35:32,2.15,8.174641927083332,False,Al Qaşr,South,Jordan,True,"22km ESE of Al Qaşr, Jordan",22km East-Southeast
