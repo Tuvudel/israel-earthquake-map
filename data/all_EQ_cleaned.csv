@@ -1,4 +1,6 @@
 epiid,latitude,longitude,date,date-time,magnitude,depth,felt?,city,area,country,on_land,location_text,distance_from
+202612150743,29.265687942504883,34.77123260498047,15/12/2026,15/12/2026 07:43:01,1.875098102461718,20.792539596557617,False,Tala Bay,Sinai,Egypt,False,26km NE of South Sinai coast,26km Northeast
+202612130900,35.25507736206055,23.252912521362305,13/12/2026,13/12/2026 09:00:39,3.71787706330646,100.0,False,Palaióchora,Crete,Greece,False,39km E of Crete coast,39km East
 202612130435,34.50574747721353,32.84657461431961,13/12/2026,13/12/2026 04:35:23,3.92,13.785807291666666,False,Kolossi,Cyprus,Cyprus,False,20km NNE of Akrotiri coast,20km North-Northeast
 202612121204,32.537279764811196,35.55797882080077,12/12/2026,12/12/2026 12:04:45,2.19,17.85888671875,False,Waqqāş,HaZafon,Israel,True,"4km E of Waqqāş, Israel",4km East
 202612112352,32.950141906738274,34.97271270751953,11/12/2026,11/12/2026 23:52:30,2.65,11.193847656249998,False,Acre,HaZafon,Israel,False,10km ESE of HaZafon coast,10km East-Southeast
