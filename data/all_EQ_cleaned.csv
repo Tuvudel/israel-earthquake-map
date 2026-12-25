@@ -1,4 +1,5 @@
 epiid,latitude,longitude,date,date-time,magnitude,depth,felt?,city,area,country,on_land,location_text,distance_from
+202612240324,33.31650034586588,35.38920440673828,24/12/2026,24/12/2026 03:24:42,2.46,6.978352864583332,False,Nabatîyé et Tahta,South,Lebanon,True,"11km NE of Nabatîyé et Tahta, Lebanon",11km Northeast
 202612232153,32.51969909667969,34.6508457513503,23/12/2026,23/12/2026 21:53:18,2.41,23.754882812499996,False,Sdot Yam,HaZafon,Israel,False,23km E of Haifa coast,23km East
 202612231940,36.27742513020833,28.949726055194805,23/12/2026,23/12/2026 19:40:46,4.02,117.578125,False,Ölüdeniz,Muğla,Turkey,False,37km NNE of Muğla coast,37km North-Northeast
 202612231748,32.9461720784505,35.607998657226574,23/12/2026,23/12/2026 17:48:05,2.01,18.400065104166668,False,Tūbā Zangarīya,HaZafon,Israel,True,"3km NNW of Tūbā Zangarīya, Israel",3km North-Northwest
