@@ -1,4 +1,8 @@
 epiid,latitude,longitude,date,date-time,magnitude,depth,felt?,city,area,country,on_land,location_text,distance_from
+202612260811,34.72578938802083,33.16220826740506,26/12/2026,26/12/2026 08:11:23,3.24,39.6484375,False,Ágios Týchon,Cyprus,Cyprus,True,2km W of Ágios Týchon,2km West
+202612260613,31.401341756184895,35.300133222415106,26/12/2026,26/12/2026 06:13:19,1.8,6.551106770833333,False,Khallat al Mayyah,HaDarom,Israel,True,"16km WNW of Khallat al Mayyah, Israel",16km West-Northwest
+202612252235,31.947476704915363,35.50009494357639,25/12/2026,25/12/2026 22:35:33,2.11,11.535644531250002,False,Al ‘Awjā,West Bank,Palestine,True,"3km W of Al ‘Awjā, Palestine",3km West
+202612251402,27.88407389322917,34.237095424107146,25/12/2026,25/12/2026 14:02:27,2.87,66.9921875,False,Sharm el-Sheikh,Sinai,Egypt,True,"10km ENE of Sharm el-Sheikh, Egypt",10km East-Northeast
 202612240324,33.31650034586588,35.38920440673828,24/12/2026,24/12/2026 03:24:42,2.46,6.978352864583332,False,Nabatîyé et Tahta,South,Lebanon,True,"11km NE of Nabatîyé et Tahta, Lebanon",11km Northeast
 202612232153,32.51969909667969,34.6508457513503,23/12/2026,23/12/2026 21:53:18,2.41,23.754882812499996,False,Sdot Yam,HaZafon,Israel,False,23km E of Haifa coast,23km East
 202612231940,36.27742513020833,28.949726055194805,23/12/2026,23/12/2026 19:40:46,4.02,117.578125,False,Ölüdeniz,Muğla,Turkey,False,37km NNE of Muğla coast,37km North-Northeast
