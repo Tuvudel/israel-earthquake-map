@@ -1,4 +1,10 @@
 epiid,latitude,longitude,date,date-time,magnitude,depth,felt?,city,area,country,on_land,location_text,distance_from
+202612272302,35.007080078125,26.72470953525641,27/12/2026,27/12/2026 23:02:01,4.55,30.078125,False,Palekastro,South Aegean,Greece,False,48km WNW of South Aegean coast,48km West-Northwest
+202612272239,35.097819010416664,26.959234775641026,27/12/2026,27/12/2026 22:39:16,4.46,60.15625,False,Karpathos,South Aegean,Greece,False,51km NNE of South Aegean coast,51km North-Northeast
+202612272230,35.025227864583336,27.00390625,27/12/2026,27/12/2026 22:30:43,5.01,96.61458333333331,False,Karpathos,South Aegean,Greece,False,57km NNE of South Aegean coast,57km North-Northeast
+202612272122,34.607828776041664,26.739270174050635,27/12/2026,27/12/2026 21:22:58,4.39,30.078125,False,Palekastro,Crete,Greece,False,79km NW of Crete coast,79km Northwest
+202612272106,34.93448893229166,27.14908854166667,27/12/2026,27/12/2026 21:06:54,4.92,97.52604166666664,False,Karpathos,South Aegean,Greece,False,64km N of South Aegean coast,64km North
+202612270700,34.57153320312499,26.805429193037977,27/12/2026,27/12/2026 07:00:14,4.38,30.078125,False,Palekastro,Crete,Greece,False,86km NW of Crete coast,86km Northwest
 202612260811,34.72578938802083,33.16220826740506,26/12/2026,26/12/2026 08:11:23,3.24,39.6484375,False,Ágios Týchon,Cyprus,Cyprus,True,2km W of Ágios Týchon,2km West
 202612260613,31.401341756184895,35.300133222415106,26/12/2026,26/12/2026 06:13:19,1.8,6.551106770833333,False,Khallat al Mayyah,HaDarom,Israel,True,"16km WNW of Khallat al Mayyah, Israel",16km West-Northwest
 202612252235,31.947476704915363,35.50009494357639,25/12/2026,25/12/2026 22:35:33,2.11,11.535644531250002,False,Al ‘Awjā,West Bank,Palestine,True,"3km W of Al ‘Awjā, Palestine",3km West
