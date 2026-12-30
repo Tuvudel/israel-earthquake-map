@@ -1,4 +1,7 @@
 epiid,latitude,longitude,date,date-time,magnitude,depth,felt?,city,area,country,on_land,location_text,distance_from
+202612291355,32.93369547526041,32.33663330078124,29/12/2026,29/12/2026 13:55:28,3.3,32.584635416666664,False,‘Izbat al Burj,North,Egypt,False,165km SSW of Damietta coast,165km South-Southwest
+202612290225,35.18855794270833,26.769381009615383,29/12/2026,29/12/2026 02:25:00,4.47,99.34895833333333,False,Palekastro,South Aegean,Greece,False,47km W of South Aegean coast,47km West
+202612290016,34.44449869791667,26.926720727848107,29/12/2026,29/12/2026 00:16:18,4.27,96.61458333333331,False,Palekastro,Crete,Greece,False,104km NW of Crete coast,104km Northwest
 202612281126,35.39952596028646,26.64513847155449,28/12/2026,28/12/2026 11:26:32,5.118773764539906,15.152994791666668,False,Palekastro,South Aegean,Greece,False,42km WSW of South Aegean coast,42km West-Southwest
 202612281027,35.425811767578125,26.727516174316406,28/12/2026,28/12/2026 10:27:15,5.067944946359047,17.316457748413086,False,Karpathos,South Aegean,Greece,False,45km ENE of South Aegean coast,45km East-Northeast
 202612280423,34.753011067708336,26.871588212025316,28/12/2026,28/12/2026 04:23:54,4.58,28.25520833333333,False,Palekastro,Crete,Greece,False,75km NW of Crete coast,75km Northwest
